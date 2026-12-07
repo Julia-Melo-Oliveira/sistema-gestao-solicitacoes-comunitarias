@@ -3,6 +3,7 @@ name: CI
 on:
   push:
     branches:
+      - revisao-tecnica
       - main
 
 jobs:
@@ -16,6 +17,6 @@ jobs:
         with:
           node-version: 20
 
-      - run: npm install
+      - run: npm ci
 
       - run: npm test
